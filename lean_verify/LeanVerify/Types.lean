@@ -1,12 +1,6 @@
+-- Grounded in claudius-ptolemy-ai (programs/launchpad/src/lib.rs, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=PTOLEMY)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def claudius_ptolemy_aiInitialPrice : Nat := 100000
+def claudius_ptolemy_aiSlope : Nat := 10
+def claudius_ptolemy_aiDecimals : Nat := 9
 end LeanVerify
